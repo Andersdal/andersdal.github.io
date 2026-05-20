@@ -1,0 +1,682 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Anders Dalgaard — Product Manager</title>
+  <meta name="description" content="Anders Dalgaard — Director of Product Management at Keepit. Building B2B SaaS products in Copenhagen." />
+  <link rel="preconnect" href="https://rsms.me/" />
+  <link rel="stylesheet" href="https://rsms.me/inter/inter.css" />
+  <style>
+    :root {
+      --bg: #fafaf7;
+      --surface: #ffffff;
+      --ink: #111111;
+      --ink-soft: #3a3a3a;
+      --muted: #6b6b6b;
+      --rule: #e6e3dc;
+      --accent: #b9542b;
+      --max: 720px;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { -webkit-text-size-adjust: 100%; }
+
+    body {
+      margin: 0;
+      font-family: 'Inter', ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      font-feature-settings: 'ss01', 'cv11';
+      color: var(--ink);
+      background: var(--bg);
+      line-height: 1.6;
+      font-size: 17px;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    @supports (font-variation-settings: normal) {
+      body { font-family: 'Inter var', ui-sans-serif, system-ui, sans-serif; }
+    }
+
+    a {
+      color: var(--ink);
+      text-decoration: none;
+      border-bottom: 1px solid var(--rule);
+      transition: border-color 120ms ease, color 120ms ease;
+    }
+    a:hover { border-bottom-color: var(--accent); color: var(--accent); }
+
+    main {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 96px 28px 120px;
+    }
+
+    header.site {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 88px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    header.site .mark {
+      font-weight: 600;
+      color: var(--ink);
+      letter-spacing: -0.01em;
+    }
+
+    header.site nav a {
+      margin-left: 18px;
+      border-bottom: none;
+      color: var(--muted);
+    }
+    header.site nav a:hover { color: var(--ink); }
+
+    @media (max-width: 640px) {
+      header.site { flex-direction: column; align-items: flex-start; gap: 14px; }
+      header.site nav { display: flex; flex-wrap: wrap; gap: 14px 18px; }
+      header.site nav a { margin-left: 0; }
+    }
+
+    .hero h1 {
+      font-size: clamp(36px, 6vw, 52px);
+      line-height: 1.08;
+      letter-spacing: -0.025em;
+      margin: 0 0 18px;
+      font-weight: 600;
+    }
+
+    .hero .role {
+      font-size: 19px;
+      color: var(--ink-soft);
+      margin: 0 0 6px;
+    }
+
+    .hero .where {
+      color: var(--muted);
+      font-size: 15px;
+      margin: 0;
+    }
+
+    section {
+      margin-top: 80px;
+    }
+
+    section > h2 {
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--muted);
+      font-weight: 600;
+      margin: 0 0 24px;
+    }
+
+    .about p {
+      font-size: 18px;
+      line-height: 1.65;
+      margin: 0 0 16px;
+      color: var(--ink-soft);
+    }
+    .about p:last-child { margin-bottom: 0; }
+
+    /* Experience timeline */
+    .timeline {
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+    }
+
+    .role-group {
+      border-top: 1px solid var(--rule);
+      padding: 28px 0;
+    }
+    .role-group:last-child { border-bottom: 1px solid var(--rule); }
+
+    .role-group .company-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 14px;
+    }
+
+    .company-name {
+      font-weight: 600;
+      font-size: 18px;
+      letter-spacing: -0.01em;
+    }
+    .company-tenure {
+      font-size: 14px;
+      color: var(--muted);
+      white-space: nowrap;
+    }
+
+    .role-item {
+      padding: 10px 0;
+    }
+    .role-item + .role-item {
+      border-top: 1px dashed var(--rule);
+    }
+
+    .role-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .role-title {
+      font-weight: 500;
+      font-size: 16px;
+      color: var(--ink);
+    }
+    .role-dates {
+      font-size: 13px;
+      color: var(--muted);
+      white-space: nowrap;
+    }
+
+    .role-desc {
+      margin: 8px 0 0;
+      font-size: 15.5px;
+      color: var(--ink-soft);
+      line-height: 1.6;
+    }
+
+    .role-notes {
+      margin: 10px 0 0;
+      padding: 0;
+      list-style: none;
+      font-size: 14.5px;
+      color: var(--ink-soft);
+    }
+    .role-notes li {
+      padding-left: 18px;
+      position: relative;
+      margin-top: 4px;
+    }
+    .role-notes li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 11px;
+      width: 8px;
+      height: 1px;
+      background: var(--muted);
+    }
+
+    .customers {
+      margin-top: 12px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .customers strong {
+      color: var(--ink-soft);
+      font-weight: 500;
+    }
+
+    /* Inspiration */
+    .insp-group + .insp-group { margin-top: 36px; }
+
+    .insp-group h3 {
+      font-size: 15px;
+      font-weight: 600;
+      margin: 0 0 14px;
+      letter-spacing: -0.005em;
+      color: var(--ink);
+    }
+
+    .insp-item {
+      padding: 18px 0;
+      border-top: 1px solid var(--rule);
+    }
+    .insp-group .insp-item:last-child { border-bottom: 1px solid var(--rule); }
+
+    .insp-name {
+      font-weight: 500;
+      font-size: 16px;
+      color: var(--ink);
+      border-bottom: 1px solid transparent;
+    }
+    .insp-name:hover { color: var(--accent); border-bottom-color: var(--accent); }
+
+    .insp-host {
+      font-size: 13px;
+      color: var(--muted);
+      margin-left: 10px;
+    }
+
+    .insp-note {
+      margin: 6px 0 0;
+      font-size: 15px;
+      color: var(--ink-soft);
+      line-height: 1.55;
+    }
+
+    /* Writing / blog */
+    .writing-intro {
+      font-size: 16px;
+      color: var(--ink-soft);
+      margin: 0 0 28px;
+    }
+
+    .post {
+      padding: 22px 0;
+      border-top: 1px solid var(--rule);
+    }
+    #posts .post:last-child { border-bottom: 1px solid var(--rule); }
+
+    .post-title {
+      display: inline-block;
+      font-size: 18px;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      color: var(--ink);
+      border-bottom: 1px solid transparent;
+    }
+    .post-title:hover { color: var(--accent); border-bottom-color: var(--accent); }
+
+    .post-meta {
+      margin: 6px 0 0;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .post-excerpt {
+      margin: 10px 0 0;
+      font-size: 15px;
+      color: var(--ink-soft);
+      line-height: 1.6;
+    }
+
+    .posts-status {
+      color: var(--muted);
+      font-size: 14.5px;
+      padding: 18px 0;
+    }
+
+    .writing-footer {
+      margin-top: 22px;
+      font-size: 14px;
+    }
+
+    /* Contact */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 4px;
+      font-size: 17px;
+    }
+    .contact-row {
+      display: flex;
+      gap: 18px;
+      padding: 10px 0;
+      border-top: 1px solid var(--rule);
+    }
+    .contact-row:last-child { border-bottom: 1px solid var(--rule); }
+    .contact-row .label {
+      width: 96px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .contact-row .value { color: var(--ink); }
+
+    footer {
+      margin-top: 96px;
+      font-size: 13px;
+      color: var(--muted);
+      text-align: left;
+    }
+
+    @media (max-width: 520px) {
+      main { padding: 64px 22px 80px; }
+      header.site { margin-bottom: 56px; }
+      section { margin-top: 56px; }
+      .role-head { flex-direction: column; gap: 2px; }
+      .company-row { flex-direction: column; align-items: flex-start; gap: 2px; }
+      .contact-row .label { width: 80px; }
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #111110;
+        --surface: #1a1a18;
+        --ink: #f1efe9;
+        --ink-soft: #c8c5be;
+        --muted: #8a8780;
+        --rule: #2a2926;
+        --accent: #e08259;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header class="site">
+      <span class="mark">Anders Dalgaard</span>
+      <nav aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#inspiration">Inspiration</a>
+        <a href="#writing">Writing</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <section class="hero" aria-labelledby="title">
+      <h1 id="title">Building B2B SaaS products that earn their place.</h1>
+      <p class="role">Director of Product Management at <a href="https://www.keepit.com" target="_blank" rel="noopener">Keepit</a>.</p>
+      <p class="where">Copenhagen, Denmark.</p>
+    </section>
+
+    <section id="about" class="about" aria-labelledby="about-h">
+      <h2 id="about-h">About</h2>
+      <p>I&rsquo;ve spent more than a decade in B2B SaaS &mdash; long enough to have done most of the jobs around the product before doing the product job itself. Sales, support, account management, customer success, sales engineering, and now product management.</p>
+      <p>That route shaped how I work. I think about products in terms of the people who have to sell, deploy, support, and live inside them. The best ideas in product almost always come from being close enough to a customer to feel where a workflow breaks.</p>
+      <p>Today I lead a team of product managers at Keepit, focused on making it easy for partners, distributors, and the wider channel to do business with us. Before this, I led product for the core platform; before that, I built our first sales engineering team.</p>
+    </section>
+
+    <section id="experience" aria-labelledby="exp-h">
+      <h2 id="exp-h">Experience</h2>
+
+      <div class="timeline">
+
+        <article class="role-group">
+          <div class="company-row">
+            <span class="company-name">Keepit</span>
+            <span class="company-tenure">Nov 2020 &mdash; Present &middot; 5y 7mo</span>
+          </div>
+
+          <div class="role-item">
+            <div class="role-head">
+              <span class="role-title">Director of Product Management &mdash; Enablement</span>
+              <span class="role-dates">Jan 2025 &mdash; Present</span>
+            </div>
+            <p class="role-desc">Own the product experience for Keepit&rsquo;s partners and distributors. The team&rsquo;s job is to make doing business with Keepit feel effortless across the channel &mdash; automating workflows and giving the people who manage Keepit customer accounts the tools they actually need.</p>
+          </div>
+
+          <div class="role-item">
+            <div class="role-head">
+              <span class="role-title">Director of Product Management &mdash; Common Platform</span>
+              <span class="role-dates">May 2022 &mdash; Jan 2025</span>
+            </div>
+            <p class="role-desc">Led the strategic direction of the Keepit platform &mdash; the core service that runs across every supported workload. Worked with a team of PMs to prioritise new functionality and bring commercial reality into the product process.</p>
+          </div>
+
+          <div class="role-item">
+            <div class="role-head">
+              <span class="role-title">Sales Engineering Manager</span>
+              <span class="role-dates">Nov 2020 &mdash; Jun 2022</span>
+            </div>
+            <p class="role-desc">Hired as the first full-time Sales Engineer. Built the pre-sales motion from proof-of-concept through onboarding, embedded the process across the org, and grew the SE team. Stayed personally close to large enterprise and strategic deals.</p>
+          </div>
+        </article>
+
+        <article class="role-group">
+          <div class="company-row">
+            <span class="company-name">Freelance</span>
+            <span class="company-tenure">Aug 2020 &mdash; Nov 2020</span>
+          </div>
+          <div class="role-item">
+            <div class="role-head">
+              <span class="role-title">Customer Success Specialist</span>
+              <span class="role-dates">Aug 2020 &mdash; Nov 2020</span>
+            </div>
+            <p class="role-desc">A short freelance stretch between roles, advising on customer success setup.</p>
+          </div>
+        </article>
+
+        <article class="role-group">
+          <div class="company-row">
+            <span class="company-name">TwentyThree</span>
+            <span class="company-tenure">Apr 2013 &mdash; Jun 2020 &middot; 7y 3mo</span>
+          </div>
+
+          <div class="role-item">
+            <div class="role-head">
+              <span class="role-title">Head of Customer Success</span>
+              <span class="role-dates">Sep 2015 &mdash; Jun 2020</span>
+            </div>
+            <p class="role-desc">Ran all customer success and support. Hired and managed the team. Was the product expert and escalation point when things got hard.</p>
+            <ul class="role-notes">
+              <li>Stood up the support stack: Zendesk, Intercom, HubSpot &mdash; with dashboards that actually got read.</li>
+              <li>Rolled out Natero for churn prevention, retention, and activation.</li>
+              <li>Built and ran a 4-week onboarding programme for every new customer.</li>
+              <li>Direct account owner for the largest enterprise customers.</li>
+            </ul>
+            <p class="customers"><strong>Selected customers:</strong> Spotify, Novo Nordisk, Sitecore, KPMG, SimCorp, Telia, Novozymes, Rambøll, Dynaudio, Jyske Bank TV, DBU TV.</p>
+          </div>
+
+          <div class="role-item">
+            <div class="role-head">
+              <span class="role-title">Customer Success Manager</span>
+              <span class="role-dates">Apr 2013 &mdash; Jan 2016</span>
+            </div>
+            <p class="role-desc">First dedicated CSM at the company. Took over support and account management for ~150&ndash;200 customers. Implemented the first proper support tool (Zendesk) and owned onboarding across the Nordics.</p>
+          </div>
+        </article>
+
+        <article class="role-group">
+          <div class="company-row">
+            <span class="company-name">Earlier</span>
+            <span class="company-tenure">2011 &mdash; 2014</span>
+          </div>
+
+          <div class="role-item">
+            <div class="role-head">
+              <span class="role-title">Silicon Vikings &mdash; Project Manager, Events</span>
+              <span class="role-dates">Sep 2012 &mdash; Jan 2014</span>
+            </div>
+            <p class="role-desc">Ran events for the Copenhagen chapter, bringing together Nordic founders and the wider entrepreneurial scene.</p>
+          </div>
+
+          <div class="role-item">
+            <div class="role-head">
+              <span class="role-title">LEGO Group &mdash; Master&rsquo;s Thesis</span>
+              <span class="role-dates">Jun 2012 &mdash; Apr 2013</span>
+            </div>
+            <p class="role-desc">Researched the value LEGO generates through crowdsourcing and engaging its user community.</p>
+          </div>
+
+          <div class="role-item">
+            <div class="role-head">
+              <span class="role-title">Skandinavisk SR &mdash; Brand Activation Manager</span>
+              <span class="role-dates">Jul 2012 &mdash; Mar 2013</span>
+            </div>
+            <p class="role-desc">Built a brand activation strategy for an early-stage company using social, content, and affiliate channels.</p>
+          </div>
+
+          <div class="role-item">
+            <div class="role-head">
+              <span class="role-title">CBS Case Forum &mdash; Business Developer</span>
+              <span class="role-dates">2011 &mdash; Jul 2012</span>
+            </div>
+            <p class="role-desc">Brought in partner companies and organisations to create live business cases for students. Helped shape the strategy and the website.</p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section id="inspiration" aria-labelledby="insp-h">
+      <h2 id="insp-h">Inspiration</h2>
+
+      <div class="insp-group">
+        <h3>Listening &amp; reading</h3>
+
+        <div class="insp-item">
+          <a class="insp-name" href="https://www.therestishistory.com" target="_blank" rel="noopener">The Rest is History</a>
+          <span class="insp-host">therestishistory.com</span>
+          <p class="insp-note">Tom Holland and Dominic Sandbrook prove that history, told well, beats almost any other form of entertainment. The nerd in me is very happy.</p>
+        </div>
+
+        <div class="insp-item">
+          <a class="insp-name" href="https://wondery.com/shows/how-i-built-this/" target="_blank" rel="noopener">How I Built This</a>
+          <span class="insp-host">Guy Raz &middot; Wondery</span>
+          <p class="insp-note">Founder stories told without the polish &mdash; how companies actually got off the ground, with the doubts and detours intact.</p>
+        </div>
+
+        <div class="insp-item">
+          <a class="insp-name" href="https://www.lennyspodcast.com" target="_blank" rel="noopener">Lenny&rsquo;s Podcast</a>
+          <span class="insp-host">lennyspodcast.com</span>
+          <p class="insp-note">The most useful product-craft show I listen to. Deep, specific conversations with the people actually doing the work.</p>
+        </div>
+
+        <div class="insp-item">
+          <a class="insp-name" href="https://lexfridman.com/podcast/" target="_blank" rel="noopener">Lex Fridman Podcast</a>
+          <span class="insp-host">lexfridman.com</span>
+          <p class="insp-note">Long-form conversations with people who think for a living &mdash; scientists, founders, and public figures. A reminder that depth beats speed.</p>
+        </div>
+      </div>
+
+      <div class="insp-group">
+        <h3>Products I admire</h3>
+
+        <div class="insp-item">
+          <a class="insp-name" href="https://basecamp.com" target="_blank" rel="noopener">Basecamp</a>
+          <span class="insp-host">basecamp.com</span>
+          <p class="insp-note">Calm, opinionated software from a company that runs itself the way they tell you to run yours. A masterclass in saying no.</p>
+        </div>
+
+        <div class="insp-item">
+          <a class="insp-name" href="https://www.lego.com" target="_blank" rel="noopener">LEGO</a>
+          <span class="insp-host">lego.com</span>
+          <p class="insp-note">I wrote my master&rsquo;s thesis with LEGO on the value of crowdsourcing and community. Still inspired by how they treat the product as a system, a brand, and a generational object all at once.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="writing" aria-labelledby="writing-h">
+      <h2 id="writing-h">Writing</h2>
+      <p class="writing-intro">I publish on <a href="https://world.hey.com/anders.dalgaard" target="_blank" rel="noopener">HEY World</a>. Latest posts below.</p>
+
+      <div id="posts" role="list">
+        <div class="posts-status" id="posts-status">Loading posts&hellip;</div>
+      </div>
+
+      <p class="writing-footer"><a href="https://world.hey.com/anders.dalgaard" target="_blank" rel="noopener">All posts on HEY World &rarr;</a></p>
+    </section>
+
+    <section id="contact" aria-labelledby="contact-h">
+      <h2 id="contact-h">Contact</h2>
+      <div class="contact-grid">
+        <div class="contact-row">
+          <span class="label">Email</span>
+          <span class="value"><a href="mailto:anders.dalgaard@gmail.com">anders.dalgaard@gmail.com</a></span>
+        </div>
+        <div class="contact-row">
+          <span class="label">LinkedIn</span>
+          <span class="value"><a href="https://www.linkedin.com/in/andersdalgaard" target="_blank" rel="noopener">linkedin.com/in/andersdalgaard</a></span>
+        </div>
+        <div class="contact-row">
+          <span class="label">Location</span>
+          <span class="value">Copenhagen, Denmark</span>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      &copy; <span id="year">2026</span> Anders Dalgaard.
+    </footer>
+  </main>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // --- HEY World blog feed -------------------------------------------------
+    (function () {
+      const FEED = 'https://world.hey.com/anders.dalgaard/feed.atom';
+      // Fallback CORS proxies, tried in order if the direct fetch is blocked.
+      const PROXIES = [
+        u => 'https://corsproxy.io/?url=' + encodeURIComponent(u),
+        u => 'https://api.allorigins.win/raw?url=' + encodeURIComponent(u)
+      ];
+      const MAX_POSTS = 5;
+      const EXCERPT_LEN = 220;
+
+      const $posts  = document.getElementById('posts');
+      const $status = document.getElementById('posts-status');
+
+      const escapeHtml = s => String(s).replace(/[&<>"']/g, c => ({
+        '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;'
+      }[c]));
+
+      const stripTags = s => String(s).replace(/<[^>]*>/g, '').replace(/\s+/g, ' ').trim();
+
+      const formatDate = iso => {
+        try {
+          const d = new Date(iso);
+          if (isNaN(d)) return '';
+          return d.toLocaleDateString('en-GB', { year: 'numeric', month: 'long', day: 'numeric' });
+        } catch (_) { return ''; }
+      };
+
+      async function tryFetch(url) {
+        try {
+          const r = await fetch(url, { mode: 'cors' });
+          if (!r.ok) return null;
+          const text = await r.text();
+          // Quick sanity check that we got XML back, not an error page.
+          if (!/<feed[\s>]/i.test(text) && !/<entry[\s>]/i.test(text)) return null;
+          return text;
+        } catch (_) {
+          return null;
+        }
+      }
+
+      async function loadFeed() {
+        let xml = await tryFetch(FEED);
+        for (let i = 0; !xml && i < PROXIES.length; i++) {
+          xml = await tryFetch(PROXIES[i](FEED));
+        }
+        if (!xml) {
+          $status.innerHTML = 'I couldn&rsquo;t load the latest posts here right now. <a href="https://world.hey.com/anders.dalgaard" target="_blank" rel="noopener">Read them on HEY World &rarr;</a>';
+          return;
+        }
+        renderFeed(xml);
+      }
+
+      function renderFeed(xml) {
+        const doc = new DOMParser().parseFromString(xml, 'application/xml');
+        if (doc.querySelector('parsererror')) {
+          $status.textContent = 'Couldn’t parse the feed.';
+          return;
+        }
+        const entries = Array.from(doc.querySelectorAll('entry')).slice(0, MAX_POSTS);
+        if (entries.length === 0) {
+          $status.textContent = 'No posts yet.';
+          return;
+        }
+        const html = entries.map(renderEntry).join('');
+        $posts.innerHTML = html;
+      }
+
+      function renderEntry(entry) {
+        const title = entry.querySelector('title')?.textContent?.trim() || 'Untitled';
+        const linkEl = entry.querySelector('link[rel="alternate"], link');
+        const link = linkEl?.getAttribute('href') || '#';
+        const dateRaw = entry.querySelector('published')?.textContent
+                     || entry.querySelector('updated')?.textContent || '';
+        const summaryRaw = entry.querySelector('summary')?.textContent
+                        || entry.querySelector('content')?.textContent || '';
+        const cleanSummary = stripTags(summaryRaw);
+        const truncated = cleanSummary.length > EXCERPT_LEN;
+        const excerpt = truncated ? cleanSummary.slice(0, EXCERPT_LEN).replace(/\s+\S*$/, '') + '…'
+                                  : cleanSummary;
+        return [
+          '<article class="post" role="listitem">',
+            '<a class="post-title" href="', escapeHtml(link), '" target="_blank" rel="noopener">', escapeHtml(title), '</a>',
+            dateRaw ? '<p class="post-meta">' + escapeHtml(formatDate(dateRaw)) + '</p>' : '',
+            excerpt ? '<p class="post-excerpt">' + escapeHtml(excerpt) + '</p>' : '',
+          '</article>'
+        ].join('');
+      }
+
+      loadFeed();
+    })();
+  </script>
+</body>
+</html>
